@@ -126,7 +126,7 @@ def readme(d, res, by):
           "All data is in [`resources.yaml`](resources.yaml). Edit or add an entry, run `python build.py`, and open a "
           "pull request. The README and the web page are generated from the YAML file; do not edit them by hand. "
           "The format of an entry is described at the top of the YAML file.", "",
-          "Last checked: %s." % d.get("checked", "November 2026"), ""]
+          "Original catalog checked: %s. Later additions may have their own check dates in the entry notes." % d.get("checked", "November 2026"), ""]
     return "\n".join(L)
 
 

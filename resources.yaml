@@ -13,7 +13,7 @@
 #   unknown  could not be determined
 # `via` names the offering that provides the material.
 #
-# Every entry was checked against its web pages in November 2026 (field `checked`).
+# The original catalog was checked in November 2026 (field `checked`). Later additions can include a separate check date.
 
 groups:
   - id: course
@@ -891,6 +891,18 @@ resources:
   materials:
     notes: {status: free}
   note: Popular-science introductions with good graphics; useful for a motivating first lecture.
+
+- id: botstest-imitation-roadmap
+  group: learning
+  name: "Collect demonstrations and train an imitation policy"
+  institution: BotsTest
+  level: intermediate
+  topics: [learning, manipulation]
+  offerings:
+    - {name: "Written roadmap", url: "https://botstest.com/roadmaps/research/imitation-learning-data-policy/", cost: free}
+  materials:
+    notes: {status: free, via: "Written roadmap"}
+  note: Practical reading on checking demonstration data, training a bounded manipulation task, and held-out policy evaluation. Codex checked this source on 2 December 2026.
 
 # ============================================================== software
 - id: webots

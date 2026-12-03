@@ -388,6 +388,7 @@ Courses and tutorials on learning-based robotics, and introductions to physical 
 | **[Robot Learning (CS 4756 / 5756)](https://www.cs.cornell.edu/courses/cs4756/2026sp/)**<br><sub>Cornell University, 2026</sub> | slides, exercises, code |  | Python |  |
 | **[Embodied AI (CS 539)](https://web.engr.oregonstate.edu/~leestef/courses/2019/fall/cs539.html)**<br><sub>Oregon State University, 2019</sub> | slides |  |  |  |
 | **[What is physical AI? Introductory articles](https://towardsdatascience.com/physical-ai-what-it-is-and-what-it-is-not/)**<br><sub>2025</sub> | notes |  |  | [A beginner's guide to physical AI](https://tacticzhazel.substack.com/p/a-beginners-guide-to-physical-ai)<br>[HumynLabs: What is physical AI (robotics, embodied AI)](https://humynlabs.ai/blog/what-is-physical-ai-robotics-embodied-ai-explained)<br>[Universal Robots webinar: physical AI](https://video.universal-robots.com/discover-how-physical-ai-is-1) |
+| **[Collect demonstrations and train an imitation policy](https://botstest.com/roadmaps/research/imitation-learning-data-policy/)**<br><sub>BotsTest</sub> | notes |  |  |  |
 
 <details><summary>Details: offerings, sources of each material, notes</summary>
 
@@ -429,6 +430,12 @@ Courses and tutorials on learning-based robotics, and introductions to physical 
 - Offering: [Universal Robots webinar: physical AI](https://video.universal-robots.com/discover-how-physical-ai-is-1) — free
 - Materials: Notes: free
 - Popular-science introductions with good graphics; useful for a motivating first lecture.
+
+**Collect demonstrations and train an imitation policy** —  (BotsTest)
+
+- Offering: [Written roadmap](https://botstest.com/roadmaps/research/imitation-learning-data-policy/) — free
+- Materials: Notes: free (Written roadmap)
+- Practical reading on checking demonstration data, training a bounded manipulation task, and held-out policy evaluation. Codex checked this source on 2 December 2026.
 
 </details>
 
@@ -487,4 +494,4 @@ Simulators, libraries and tools used by the courses above.
 
 All data is in [`resources.yaml`](resources.yaml). Edit or add an entry, run `python build.py`, and open a pull request. The README and the web page are generated from the YAML file; do not edit them by hand. The format of an entry is described at the top of the YAML file.
 
-Last checked: November 2026.
+Original catalog checked: November 2026. Later additions may have their own check dates in the entry notes.
